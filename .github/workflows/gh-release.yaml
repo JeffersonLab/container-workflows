@@ -28,7 +28,7 @@ jobs:
             *) echo '::error::notes-from must be merge-request or none'; exit 1 ;;
           esac
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Read version file
         id: getver
         run: |
@@ -133,7 +133,7 @@ jobs:
               main()
           PY
       - name: Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           generate_release_notes: true
           body_path: ${{ steps.notes.outputs.body_path }}

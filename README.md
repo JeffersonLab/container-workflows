@@ -82,10 +82,12 @@ jobs:
     secrets: inherit
 ```
 
-The workflow keeps `softprops/action-gh-release@v2`, whose
-[`body_path` input](https://github.com/softprops/action-gh-release/tree/v2#inputs)
-is prepended to the generated notes. Callers using `@v2` receive this feature only
-after a maintainer publishes the workflow release and moves the `v2` tag.
+The workflow uses `softprops/action-gh-release@v3`, whose
+[`body_path` input](https://github.com/softprops/action-gh-release/tree/v3#inputs)
+is prepended to the generated notes. Rerunning the release job replaces the
+release's notes, including any edits made by hand on GitHub. Callers using `@v2`
+receive changes to these workflows only after a maintainer publishes the workflow
+release and moves the `v2` tag.
 
 The release-note tests run without API calls or publishing:
 

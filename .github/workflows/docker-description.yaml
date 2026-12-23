@@ -27,6 +27,10 @@ on:
         required: true
       DOCKERHUB_TOKEN:
         required: true
+
+permissions:
+  contents: read
+
 jobs:
   update:
     runs-on: ubuntu-latest
